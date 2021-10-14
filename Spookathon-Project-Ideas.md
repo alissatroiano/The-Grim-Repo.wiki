@@ -25,7 +25,9 @@ ________________________________________________________________
 |  About/Directions      | Let's the user know how to play, by displaying an alert box with instructions (very simple JS) |
 |  Ouija experience  |  Tells a spooky story, by letting the user ask a question and using a JavaScript to randomize the way it is answered | 
 |  Planchette | an icon/image we will find online (under Creative Commons) and manipulate to only move when the user's mouse hovers over it |
-
+- Rule of 3: maybe 3 questions in a drop-down with 3 possible outcomes.
+ - 3 empty divs
+ - we control their experience
 ________________________________________________________________
 
 ### Further suggestions relating to interactive story
@@ -38,24 +40,17 @@ ________________________________________________________________
 | Child friendly audio clips  | story appropriate audio; screams, creaking doors, footsteps, breathing |
 
 
-
 ## Characters
 | Light Mode  | Dark Mode |
 | ------------- | ------------- |
 
 
-
 ## Storyline
 
-
-
 ## Tech Stack
-
 
 ## Other Mentions
 * cam capture feature to snap users image for use in story (may not work if going with a child version as not appropriate)
 * possible tie in with Grim Reaper?....
-
-
 
 
