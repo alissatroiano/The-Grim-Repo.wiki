@@ -1,6 +1,9 @@
 Welcome to the The-Grim-Repo wiki! We are combining our ideas for Code Institute's 2021 Spookathon in this Wiki :) Please feel free to add your favorite idea to this list so the team can vote!
 
 1. **Horror Support:** An online forum, where users can seek relief after encountering a spooky experience (like running away from a monster)
+* Can use Json like response table based on user input, e.g:
+    * Please tell us which killer/monster you need assistance with? 1) Myers 2) Werewolf 3) Javascript
+* Based on user response, feedback progress until user is asked to use their webcam to take a snapshot and add it to the Disguise engine...if user has added several survival based inputs, they survive, disguise worked. If not, then the Horror Support company have just had a GDPR breach where they have sent the location and image of the user to the killer......
 
 Features: 
 
