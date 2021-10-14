@@ -34,7 +34,8 @@ Features:
 
 ## Theme
 * Interactive Halloween story, age based with child friendly (light mode) & mature (dark mode).
-  
+
+
 | Dark Mode              | Light Mode              |
 | ---------------------- | ----------------------- |
 |  Escape from asylum    | Trick or treat journey  |
